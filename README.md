@@ -92,4 +92,4 @@ J'ai obtenu une admission au **Bachelor en Intelligence Artificielle de l'Univer
 
 ---
 
-**SE16ZE CORPORATION **
+**SE16ZE CORPORATION**
