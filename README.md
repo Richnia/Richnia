@@ -84,12 +84,13 @@ J'ai obtenu une admission au **Bachelor en Intelligence Artificielle de l'Univer
 
 ---
 
+
+
 ## 📊 Activité GitHub
 
-![Statistiques GitHub de Richnia](https://github-readme-stats.vercel.app/api?username=Richnia&show_icons=true&locale=fr&theme=default)
+![Série de contributions de Richnia](https://streak-stats.demolab.com/?user=Richnia&locale=fr)
 
-![Langages les plus utilisés](https://github-readme-stats.vercel.app/api/top-langs/?username=Richnia&layout=compact&locale=fr&theme=default)
-
+---
 ---
 
 **SE16ZE CORPORATION**
