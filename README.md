@@ -88,7 +88,7 @@ J'ai obtenu une admission au **Bachelor en Intelligence Artificielle de l'Univer
 
 ## 📊 Activité GitHub
 
-![Série de contributions de Richnia](https://streak-stats.demolab.com/?user=Richnia&locale=fr)
+![Série de contributions de Richnia](https://streak-stats.demolab.com/?user=Richnia&locale=fr&theme=dark&background=0D1117&hide_border=true)
 
 ---
 ---
