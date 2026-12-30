@@ -42,7 +42,7 @@ Mon parcours est orienté vers la conception de solutions informatiques concrèt
 
 Actuellement étudiant en Licence 3 Génie Logiciel à l'ESGAE, je porte un intérêt particulier aux formations spécialisées en intelligence artificielle.
 
-J'ai obtenu une admission au **Bachelor en Intelligence Artificielle de l'Université de technologie de Troyes (UTT), en France**. Cette expérience représente une étape importante de mon parcours académique et a renforcé mon intérêt pour les études supérieures internationales et la spécialisation en intelligence artificielle.
+J'ai obtenu une admission au **Bachelor en Intelligence Artificielle de l'Université de technologie de Troyes (UTT)**,  Cette expérience représente une étape importante de mon parcours académique et a renforcé mon intérêt pour les études supérieures internationales et la spécialisation en intelligence artificielle.
 
 🔗 [Découvrir le Bachelor en Intelligence Artificielle de l'UTT](https://www.utt.fr/formations/bachelor-en-intelligence-artificielle-ia)
 
